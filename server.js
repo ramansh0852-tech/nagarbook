@@ -442,7 +442,8 @@ const MIME_TYPES = {
   '.svg': 'image/svg+xml',
   '.png': 'image/png',
   '.ico': 'image/x-icon',
-  '.webmanifest': 'application/manifest+json'
+  '.webmanifest': 'application/manifest+json',
+  '.apk': 'application/vnd.android.package-archive'
 };
 
 function serveStatic(req, res, pathname) {
