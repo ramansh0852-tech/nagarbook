@@ -461,8 +461,11 @@ function serveStatic(req, res, pathname) {
       return sendJson(res, 404, { error: 'Not found' });
     }
     const ext = path.extname(safePath);
+    const contentType = path.basename(safePath) === 'manifest.json'
+      ? 'application/manifest+json; charset=utf-8'
+      : (MIME_TYPES[ext] || 'application/octet-stream');
     res.writeHead(200, {
-      'Content-Type': MIME_TYPES[ext] || 'application/octet-stream',
+      'Content-Type': contentType,
       'X-Content-Type-Options': 'nosniff'
     });
     fs.createReadStream(safePath).pipe(res);
