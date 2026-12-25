@@ -1,9 +1,9 @@
 {
-  "appId": "in.nagarbook.app",
+  "appId": "com.onrender.nagarbook.twa",
   "appName": "NagarBook",
   "webDir": "public",
   "server": {
-    "url": "https://REPLACE-WITH-YOUR-LIVE-DOMAIN.com",
+    "url": "https://nagarbook.onrender.com",
     "cleartext": false
   },
   "android": {

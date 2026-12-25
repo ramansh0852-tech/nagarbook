@@ -1,7 +1,7 @@
 {
-  "packageId": "in.nagarbook.app",
-  "host": "REPLACE-WITH-YOUR-LIVE-DOMAIN.com",
-  "name": "NagarBook — Local Directory",
+  "packageId": "com.onrender.nagarbook.twa",
+  "host": "nagarbook.onrender.com",
+  "name": "NagarBook — Local Services Directory",
   "launcherName": "NagarBook",
   "display": "standalone",
   "themeColor": "#143B34",
@@ -10,18 +10,18 @@
   "backgroundColor": "#FAF9F6",
   "enableNotifications": false,
   "startUrl": "/",
-  "iconUrl": "https://REPLACE-WITH-YOUR-LIVE-DOMAIN.com/icon.svg",
-  "maskableIconUrl": "https://REPLACE-WITH-YOUR-LIVE-DOMAIN.com/icon.svg",
+  "iconUrl": "https://nagarbook.onrender.com/icons/icon-512.png",
+  "maskableIconUrl": "https://nagarbook.onrender.com/icons/icon-maskable-512.png",
   "signingKey": {
-    "path": "./android.keystore",
+    "path": "./nagarbook-release.jks",
     "alias": "nagarbook"
   },
-  "appVersionName": "1.0.0",
+  "appVersionName": "1.0.0.0",
   "appVersionCode": 1,
   "shortcuts": [],
-  "generatorApp": "bubblewrap-cli",
+  "generatorApp": "pwabuilder",
   "fallbackType": "customtabs",
   "features": {},
   "orientation": "portrait",
-  "minSdkVersion": 23
+  "minSdkVersion": 24
 }

@@ -3,9 +3,9 @@
     "relation": ["delegate_permission/common.handle_all_urls"],
     "target": {
       "namespace": "android_app",
-      "package_name": "in.nagarbook.app",
+      "package_name": "com.onrender.nagarbook.twa",
       "sha256_cert_fingerprints": [
-        "REPLACE_WITH_YOUR_PLAY_APP_SIGNING_SHA256_FINGERPRINT"
+        "9F:03:1C:18:9B:4B:0F:4B:CA:8B:18:3E:59:91:6B:F4:64:E4:BB:B7:08:A8:D5:EE:1A:9D:D5:14:E0:E0:29:C8"
       ]
     }
   }
