@@ -1,0 +1,18 @@
+{
+  "name": "NagarBook — Local Services Directory",
+  "short_name": "NagarBook",
+  "description": "Save and discover plumbers, electricians, carpenters, mechanics, doctors, and trusted local contacts city and town-wise with contact details and past reviews.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FAF9F6",
+  "theme_color": "#143B34",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

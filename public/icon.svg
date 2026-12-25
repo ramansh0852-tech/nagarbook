@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="NagarBook icon">
+  <rect width="128" height="128" rx="28" fill="#143B34"/>
+  <path d="M36 28h52a8 8 0 0 1 8 8v56a8 8 0 0 1-8 8H36a10 10 0 0 1-10-10V38a10 10 0 0 1 10-10z" fill="#FAF9F6"/>
+  <rect x="26" y="28" width="12" height="72" rx="4" fill="#D97706"/>
+  <circle cx="67" cy="56" r="11" fill="#143B34"/>
+  <path d="M49 82c0-9.9 8.1-16 18-16s18 6.1 18 16" fill="none" stroke="#143B34" stroke-width="6" stroke-linecap="round"/>
+</svg>

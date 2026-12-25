@@ -1,0 +1,27 @@
+{
+  "packageId": "in.nagarbook.app",
+  "host": "REPLACE-WITH-YOUR-LIVE-DOMAIN.com",
+  "name": "NagarBook — Local Directory",
+  "launcherName": "NagarBook",
+  "display": "standalone",
+  "themeColor": "#143B34",
+  "navigationColor": "#143B34",
+  "navigationColorDark": "#0F1513",
+  "backgroundColor": "#FAF9F6",
+  "enableNotifications": false,
+  "startUrl": "/",
+  "iconUrl": "https://REPLACE-WITH-YOUR-LIVE-DOMAIN.com/icon.svg",
+  "maskableIconUrl": "https://REPLACE-WITH-YOUR-LIVE-DOMAIN.com/icon.svg",
+  "signingKey": {
+    "path": "./android.keystore",
+    "alias": "nagarbook"
+  },
+  "appVersionName": "1.0.0",
+  "appVersionCode": 1,
+  "shortcuts": [],
+  "generatorApp": "bubblewrap-cli",
+  "fallbackType": "customtabs",
+  "features": {},
+  "orientation": "portrait",
+  "minSdkVersion": 23
+}

@@ -1,0 +1,12 @@
+{
+  "name": "nagarbook",
+  "version": "1.0.0",
+  "description": "City and town-wise local services & important contacts directory (mobile-first PWA + SQLite API)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=22.5.0"
+  }
+}

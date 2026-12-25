@@ -1,0 +1,13 @@
+{
+  "appId": "in.nagarbook.app",
+  "appName": "NagarBook",
+  "webDir": "public",
+  "server": {
+    "url": "https://REPLACE-WITH-YOUR-LIVE-DOMAIN.com",
+    "cleartext": false
+  },
+  "android": {
+    "allowMixedContent": false,
+    "backgroundColor": "#143B34"
+  }
+}
